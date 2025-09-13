@@ -1,0 +1,33 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/server_3-0.1.0-SNAPSHOT.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	web[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/web[0m
+[0m[[0m[0mdebug[0m] [0m[0m	web/index.html[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/web/index.html[0m
+[0m[[0m[0mdebug[0m] [0m[0m	web/client-fastopt.js[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/web/client-fastopt.js[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$$anon$5.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$$anon$5.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$$anon$4.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$$anon$4.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$$anon$6.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$$anon$6.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$$anon$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$$anon$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$$anon$3.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$$anon$3.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main$$anon$7.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main$$anon$7.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/Main.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/org/ibm/Main.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m

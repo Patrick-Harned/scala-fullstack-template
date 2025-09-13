@@ -1,0 +1,3 @@
+[0m[[0m[0mdebug[0m] [0m[0mCopy resource mappings: [0m
+[0m[[0m[0mdebug[0m] [0m[0m	(/home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/resource_managed/main/web/client-fastopt.js,/home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/web/client-fastopt.js)[0m
+[0m[[0m[0mdebug[0m] [0m[0m	(/home/pat/Projects/internalProjects/watsonxai-shell/server/src/main/resources/web/index.html,/home/pat/Projects/internalProjects/watsonxai-shell/server/target/scala-3.7.1/classes/web/index.html)[0m

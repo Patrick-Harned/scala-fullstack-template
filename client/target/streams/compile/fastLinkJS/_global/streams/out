@@ -1,0 +1,27 @@
+[0m[[0m[0minfo[0m] [0m[0mFast optimizing /home/pat/Projects/internalProjects/watsonxai-shell/client/target/scala-3.7.1/client-fastopt[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Compute reachability: 141622 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Assemble LinkedClasses: 57456 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: 252262 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: Desugar: 15960 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: 16093 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Batch mode: false[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Incremental part: 58005 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Elidable constructors: 1407 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizing 4 methods.[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizer part: 7704 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: 76391 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Compute reachability: 59340 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Assemble LinkedClasses: 20576 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: 80889 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Calculate Dependency Info: 933 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Analyze Modules: 249 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Assemble Modules: 2281 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: 3607 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Generate Classes: 30339 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Write trees: 1674 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Class tree cache stats: reused: 1375 -- invalidated: 2[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Method tree cache stats: reused: 5562 -- invalidated: 3[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Pre prints: 7[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: 57478 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: Write result: 54564 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: total modules: 1; re-written: 1[0m

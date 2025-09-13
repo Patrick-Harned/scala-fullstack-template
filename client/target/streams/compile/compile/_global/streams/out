@@ -1,0 +1,17 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: /home/pat/Projects/internalProjects/watsonxai-shell/client/src/main/scala/org/ibm/client/Main.scala:18:7 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m17 |[0m    FetchBackend()[0m
+[0m[[0m[31merror[0m] [0m[0m[31m18 |[0m      .flatMap { [36mbackend[0m =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m    ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mvalue flatMap is not a member of sttp.client3.SttpBackend[scala.concurrent.Future, sttp.capabilities.WebSockets], but could be made available as an extension method.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mThe following import might fix the problem:[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  import sttp.monad.syntax.MonadErrorOps[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E006] Not Found Error: /home/pat/Projects/internalProjects/watsonxai-shell/client/src/main/scala/org/ibm/client/Main.scala:32:4 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m32 |[0m    renderOnDom([0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m    ^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m    Not found: renderOnDom[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m

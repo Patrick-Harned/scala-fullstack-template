@@ -1,0 +1,15 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /home/pat/Projects/internalProjects/watsonxai-shell/shared/target/scala-3.7.1/shared_3-0.1.0-SNAPSHOT.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/shared/target/scala-3.7.1/classes/org[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/shared/target/scala-3.7.1/classes/org/ibm[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/shared[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/shared/target/scala-3.7.1/classes/org/ibm/shared[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/shared/HelloResponse.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/shared/target/scala-3.7.1/classes/org/ibm/shared/HelloResponse.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/shared/HelloResponse$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/shared/target/scala-3.7.1/classes/org/ibm/shared/HelloResponse$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	org/ibm/shared/HelloResponse.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/pat/Projects/internalProjects/watsonxai-shell/shared/target/scala-3.7.1/classes/org/ibm/shared/HelloResponse.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
